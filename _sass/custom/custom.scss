@@ -1,0 +1,12 @@
+// App icon next to the site title in the sidebar header
+.site-title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.site-icon {
+  flex: none;
+  width: 32px;
+  height: 32px;
+}

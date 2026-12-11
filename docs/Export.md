@@ -1,46 +1,33 @@
 ---
 title: Export
 nav_order: 7
-nav_exclude: false
 ---
-# Exporting Images
-Once you are done editing and processing your film images you want to export them to look at and share your photos.
 
-Exporting is done from the gallery by clicking the export button or using the shortcut ⌘E. Only images form the currently displayed gallery can be exported.
+# Export
 
-![Export Button](/assets/images/export_button.png)
+Exporting writes the developed photos as new image files. Your scans are never changed.
 
-After hitting the button the export dialogue opens that offers different options for the export:
-- Export Format: See [Image Formats](/docs/image_formats.html) 
-- *If JPEG is selected: Quality in Percentage*
-- Path for the exported images with a folder selection button
-- Option to only export the selected images
+Start an export from the gallery with the export button at the top right or ⌘E, with **Photo ▸ Export…** for the selected photos, or with **Export Folder…** in the open folder's row menu in the sidebar. Excluded photos are never exported.
 
-![Export Normal](/assets/images/export_dialogue_normal.png)
+## The export dialog
 
-After clicking "Export" the images get exported. This may take a while. The progress bar at the bottom indicates how far the export is.
+![The export dialog](/assets/images/v3/export_dialog.jpg){: width="512"}
 
-At the end your exported images can be found at the selected location.
+| Option | Choices |
+|---|---|
+| Format | PNG, JPEG or TIFF. See [Image Formats](/docs/image_formats.html#export-formats). |
+| Quality | JPEG quality in percent (only for JPEG). |
+| Size | **Full Size**, or **Long Edge** to scale the photos down so their longer side has the given number of pixels. Photos are developed at full resolution first and never enlarged. |
+| Destination | **Next to the Scans** creates a folder (named "Developed" by default) inside the folder of scans. **Other Folder** creates a folder named like the folder of scans inside a folder you choose. The path below shows where the files go. |
+| Existing Files | What happens when a file of the same name is already there: **Replace** it, **Keep Both** (the new file is saved as "name 2"), or **Skip** the photo. |
+| Photos | **All Photos** of the folder, or only the **Selection**. |
 
-### Export Preferences
-In the preferences windows (⌘,) there are multiple important settings for the image export that can help to speed up your workflow:
-- **Default JPEG Export Quality**: Instead of choosing the JPEG export quality every time you export your images you can set a preferred default. In the export dialogue the default can always be overridden.
-- **Default Export Postfix**: Images have to get an export postfix. This postfix gets appended to the filename of the original image. This postfix can be selected with this option. *The field can not be empty.*
-- **Default for Export of Photo Selection**: This toggle decides if the option to only export the gallery selection is on by default. 
+The dialog remembers your choices for the next export. Each exported file is named like its scan plus the export postfix, `-developed` by default (change it in [Settings](/docs/settings.html#export)).
 
-### "Quick Export"
-With "Quick Export" GrainForge allows you to streamline the export of your galleries by removing the need for selecting and creating folders on your disk where your exports land. The feature can be activated from the preferences (⌘,) at the top of the "Export" tab.
+After you click **Export**, the export runs in the background and the gallery footer and the folder's row in the sidebar show its progress. If some photos couldn't be exported, GrainForge lists them when the export is finished.
 
-![Quick Export in Preferences](/assets/images/quick_export.png)
+## Quick Export
 
-"Quick Export" knows three operating modes:
-- **Subfolder in Original Directory**: A subfolder with the given names gets created/used in the folder of the gallery (added folder). In this folder the images get exported to.
-- **Folder in chosen Directory**: A subfolder with the folder name of the added folder is created in a chosen directory. In this folder the images get exported to.
-- **In Original Directory**: No folders are created. The exported images get saved to the original added folder. *Exported images can be identified by the postfix.*
+With Quick Export, ⌘E and **Export…** export right away with fixed settings, without the dialog. Turn it on in **Settings ▸ Export** with **Export without showing the dialog**, and set the format, quality, size, destination, folder name and existing-files behaviour there. These settings are separate from the dialog's: what you choose in the dialog doesn't change them.
 
-When "Quick Export" is enabled you can no longer chose an export directory for your images in the export dialogue. The target folder of "Quick Export" gets displayed instead in the dialogue.
-
-![Export Dialogue with Quick Export](/assets/images/export_dialogue_quick_export.png)
-
-### Name Conflicts
-When an image that gets exported gets the same name as an existing file in the target folder the existing file gets **overridden**. Keep this in mind!
+⌥⌘E always opens the export dialog, also with Quick Export on. If the Quick Export settings can't be used (for example because the chosen folder is missing), the dialog opens instead.

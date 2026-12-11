@@ -1,31 +1,23 @@
 ---
 title: Image Formats
-nav_order: 3
-nav_exclude: false
+nav_order: 11
 ---
-# Image Formats
 
-### Input Formats
-GrainForge supports a wide range of image formats that can be imported including many RAW formats.
+# Image formats
 
-#### RAW Formats
-- .cr2
-- .nef
-- .arw
-- .dng
-- .rw2
+## Input formats
 
-#### Other Image Formats
-- .jpeg/.jpg
-- .png
-- .tiff
-- .gif
-- .bmp
-- .heic
-- .webp
+GrainForge loads these files from a folder:
 
-### Export Formats
-GrainForge supports three different export formats:
-- .jpeg (Quality is selectable)
-- .png
-- .tiff
+- **RAW:** `.cr2` (Canon), `.nef` (Nikon), `.arw` (Sony), `.rw2` (Panasonic), `.dng`, `.raw`
+- **Other:** `.jpg` / `.jpeg`, `.png`, `.tif` / `.tiff`, `.heic`, `.webp`, `.gif`, `.bmp`
+
+RAW files give the best results for negatives: GrainForge develops them from the linear sensor data, without the camera's tone curve.
+
+## Export formats
+
+| Format | Notes |
+|---|---|
+| JPEG | Quality adjustable. 8 bit. |
+| PNG | 16 bit when the scan has more than 8 bit per channel, otherwise 8 bit. |
+| TIFF | 16 bit when the scan has more than 8 bit per channel, otherwise 8 bit. |
